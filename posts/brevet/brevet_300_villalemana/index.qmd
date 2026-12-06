@@ -1,0 +1,59 @@
+---
+title: "Brevet 300 Ñuble"
+subtitle: "Chillán, San Nicolás, Quirihue, Cauquenes, Pocillas, Parral, Villa Baviera, Cachapoal, Tres Esquinas, Chillán"
+date: "2026-10-17"
+draft: true
+categories: 
+  - ciclismo
+  - fotos
+---
+
+El sábado 17 participé de la Brevet 300 kilómetros _Entre valle y secano_, organizada por Ultra Gravel y Brevet Ñuble. La ruta era 100% asfaltada y el tiempo límite era de 20 horas máximo, con 4 puntos de control presenciales.
+
+La organización fue impecable: contaba con un vehículo de soporte neutral que escoltó para salir de la zona urbana de Chillán y rondó la ruta, y un motociclista que iba revisando el estado de los randonneurs.
+
+La partida y meta fue en el Casino Marina del Sol, en Chillán. En la meta llegar tuvimos descuento para consumir y cerveza de cortesía (yo comí una hamburguesa con papitas)
+
+
+::: {.galeria}
+![](brevet_300_nuble_1.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_2.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_3.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_4.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_5.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_6.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_7.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_8.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_14.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_15.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_16.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_9.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_10.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_11.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_12.jpeg){.fotito .lightbox group="nuble"}
+![](brevet_300_nuble_13.jpeg){.fotito .lightbox group="nuble"}
+:::
+
+
+Aparentemente la escena del ultra en Ñuble es muy competitiva! La mayoría de los participantes salieron rajados y no los volvimos a ver más. Normalmente en las brevet largas, al final de la ruta unx se encuentra con ciclistas en almacenes y locales, pero aquí no se vio nadie!
+
+:::: {.tabla_ciclismo}
+| Variable                | Valor     |
+|------------------------:|-----------|
+|**Distancia total**      | 304.97 km |
+|**Ascenso acumulado**    | 2.451 m   |
+|**Velocidad promedio**   | 20.9 km/h |
+|**Tiempo en movimiento** |	14:37:22  |
+|**Tiempo total**         | 17:59:23  |
+::::
+
+Fuimos a Chillán con un compañero de ruta, Óscar, pero él fue a su ritmo y yo al mío. A pesar de haber hecho la ruta solx, no sentí soledad. El paisaje me acompañaba, y la emoción de conocer lugares totalmente desconocidos para mi me mantuvo el espíritu alto. En el último punto de control, Óscar me esperó, y nos fuimos el último tramo juntos, conversando de nuestras experiencias luego de ya cerca de 15 horas pedaleando.
+
+:::: {.strava .centrar}
+<div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="20629153842" data-style="standard" data-from-embed="false" data-token="y8jZXg4Rj85dJ3E2WEHfMklEZXahhu6cDKmG9YW_usU"></div><script src="https://strava-embeds.com/embed.js"></script>
+::::
+
+Espero poder participar de más brevets fuera de Santiago. La verdad repetir las mismas rutas una y otra vez me tiene chatx (por algo me he cambiado cada vez más al gravel)
+
+:::: {.instagram .centrar}
+::::

@@ -551,7 +551,10 @@ div.gslide-description .gslide-title {
 
 .maplibregl-canvas {
   border-radius: 12px;
-  margin-bottom: 8px !important;
+}
+
+.maplibregl-map {
+  margin-bottom: 16px !important;
 }
 
 .left {
@@ -605,6 +608,9 @@ pre > code.sourceCode > span {
 color: #f0bfe7 !important;
 }
 
+details>summary {
+  color: #6c4c68
+}
 
 #quarto-appendix.default {
   border-top: 1px solid #4a3f54 !important;

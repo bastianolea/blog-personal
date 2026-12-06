@@ -1,21 +1,29 @@
 ---
 title: "Cuestas de la Región Metropolitana"
 subtitle: "Mapa con los principales puntos de entrenamiento para ciclistas de la RM"
-format: html
-draft: true
+date: 2026-09-10
+categories: 
+  - ciclismo
+  - programación
+draft: false
+format:
+  html:
+    code-fold: true
+    code-summary: "Ver código en R"
 execute: 
-  eval: false
+  eval: true
+  message: false
+  warning: false
 ---
-
-```{r}
-library(dplyr)
-library(mapgl)
-```
 
 
 Esta tabla contiene las principales cuestas recorridas por ciclistas de la Región Metropolitana de Santiago, Chile, e incluye su longitud en kilómetros (`km`) y la pendiente de elevación promedio (`p`); es decir, cuán empinadas son.
 
 ```{r}
+library(dplyr)
+library(sf)
+library(mapgl)
+
 # tabla de coordenadas
 cuestas <- tribble(
   ~lugar,       ~lon,     ~lat,     ~km,  ~p,
