@@ -1,13 +1,16 @@
 ---
 title: "Conciertos a los que he ido"
 format: html
-date: "2026-02-11"
+date: 2026-12-08  
 categories: [música]
 ---
 
 {{< fa music >}} En este post voy a ir anotando los conciertos que he ido, sin contar las tocatas ni conciertos de música clásica.
 
 ### 2026
+- **Dying Fetus** (01/12/2026)
+- **Miserere** (27/11/2026)
+- **Opeth** (01/11/2026)
 - **Between the Buried and Me** (13/10/2026)
 - **Lifelover** (20/09/2026)
 - **Celeste** (13/09/2026)
